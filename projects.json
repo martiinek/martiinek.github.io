@@ -1,33 +1,33 @@
 [
   {
     "id": "esp32-drone-flight-controller",
-    "title": "Arduino letový kontrolér pro dron",
-    "description": "Tento projekt představuje Arduino letový kontrolér pro drony, využívající mikrokontrolér ESP32 a různé senzory pro stabilizaci letu. Implementuje PID regulační smyčky pro řízení motorů a komunikuje s dálkovým ovládáním přes NRF24L01, zatímco Bluetooth slouží pro ladění parametrů. Paralelní zpracování úloh je zajištěno pomocí FreeRTOS.",
+    "title": "ESP32 Letový kontrolér pro dron",
+    "description": "Tento projekt implementuje vlastní letový kontrolér pro kvadrokoptéru na mikrokontroléru ESP32. Využívá PID regulaci, čtení dat z inerciálních a barometrických senzorů, bezdrátovou komunikaci přes NRF24L01 a umožňuje ladění parametrů za letu pomocí Bluetooth a FreeRTOS úloh.",
     "technologies": [
       "C++",
       "Arduino",
       "ESP32",
       "FreeRTOS",
-      "PID Control",
-      "NRF24L01",
-      "Bluetooth",
       "I2C",
-      "SPI"
+      "SPI",
+      "Bluetooth"
     ],
-    "learning": "Autor mohl získat cenné zkušenosti s implementací paralelního zpracování úloh pomocí FreeRTOS na ESP32, což je klíčové pro efektivní správu komunikace (rádio, Bluetooth) a senzorických dat v reálném čase.",
+    "learning": "Autor si mohl osvojit implementaci reálného multitaskingu pomocí FreeRTOS na ESP32 pro paralelní zpracování senzorů a bezdrátové komunikace, stejně jako ladění PID regulace pro stabilizaci dronu.",
     "link": "https://github.com/martiinek/ESP32-Drone-Flight-Controller"
   },
   {
-    "id": "ardu-pi-car",
-    "title": "Autonomní mapovací auto",
-    "description": "Projekt ArduPi-Car je autonomní mapovací vozidlo, které kombinuje Arduino a Raspberry Pi pro navigaci a tvorbu 2D map prostředí. Využívá senzory jako kamera, ultrazvuk, IR enkodéry a kompas, přičemž komunikace mezi mikrokontroléry probíhá přes UART. Cílem je postupné mapování a hledání optimální cesty s detekcí překážek.",
+    "id": "ardupi-car",
+    "title": "Autonomní mapovací vozidlo",
+    "description": "Autonomní robotické vozidlo kombinující Arduino pro nízkoúrovňové řízení motorů a Raspberry Pi pro zpracování dat a mapování. Projekt využívá ultrazvukové senzory, kameru, kompas a IR enkordéry k vytváření 2D mapy prostředí.",
     "technologies": [
+      "Python",
+      "C++",
       "Arduino",
       "Raspberry Pi",
-      "Python",
-      "UART"
+      "UART",
+      "PWM"
     ],
-    "learning": "Autor projektu si mohl osvojit principy sériové komunikace (UART) mezi Arduinem a Raspberry Pi, včetně návrhu protokolu pro řízení pohybu a sběr dat ze senzorů, což je klíčové pro integraci různých hardwarových komponent v robotických systémech.",
+    "learning": "Autor si mohl osvojit návrh distribuovaného systému a implementaci sériové komunikace (UART) mezi mikrokontrolérem a jednodeskovým počítačem pro synchronizaci pohybových příkazů a senzorických dat v reálném čase.",
     "link": "https://github.com/martiinek/ArduPi-Car"
   }
 ]
