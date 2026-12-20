@@ -2,23 +2,23 @@
   {
     "id": "esp32-drone-flight-controller",
     "title": "ESP32 Letový kontrolér pro dron",
-    "description": "Firmware pro kvadrokoptéru postavený na mikrokontroléru ESP32 a platformě Arduino, který využívá PID regulaci pro stabilizaci letu. Projekt integruje bezdrátovou komunikaci NRF24L01 pro ovládání, Bluetooth pro online ladění parametrů a paralelní zpracování úloh pomocí FreeRTOS.",
+    "description": "Firmware pro kvadrokoptéru postavený na mikrokontroléru ESP32, který využívá PID regulaci a řadu senzorů pro stabilizaci letu. Projekt integruje rádiovou komunikaci NRF24L01, Bluetooth pro ladění parametrů za chodu a paralelní zpracování úloh pomocí FreeRTOS.",
     "technologies": [
       "C++",
       "Arduino",
       "ESP32",
       "FreeRTOS",
+      "Bluetooth",
       "SPI",
-      "I2C",
-      "Bluetooth"
+      "I2C"
     ],
-    "learning": "Autor si mohl osvojit implementaci souběžného zpracování (multitaskingu) na jednočipu pomocí FreeRTOS pro oddělení kritické smyčky řízení letu od bezdrátové komunikace.",
+    "learning": "Autor si mohl osvojit implementaci paralelního zpracování pomocí FreeRTOS úloh na ESP32 pro současné zajištění bezdrátové komunikace a kritických smyček letového kontroléru.",
     "link": "https://github.com/martiinek/ESP32-Drone-Flight-Controller"
   },
   {
     "id": "ardupi-car",
-    "title": "Autonomní mapovací vozidlo",
-    "description": "Autonomní robotické vozidlo kombinující Arduino a Raspberry Pi pro navigaci a tvorbu 2D map prostředí. Využívá senzory jako ultrazvuk, IR enkódery, kompas a kameru, přičemž komunikace mezi mikrokontrolérem a jednodeskovým počítačem probíhá přes UART.",
+    "title": "Autonomní mapovací auto",
+    "description": "Autonomní robotické vozidlo kombinující Raspberry Pi a Arduino pro průzkum okolí a tvorbu 2D map. Využívá senzory pro detekci překážek, ultrazvuk, kompas, kameru a komunikaci přes UART sériovou sběrnici.",
     "technologies": [
       "Python",
       "C++",
@@ -27,7 +27,7 @@
       "UART",
       "OpenCV"
     ],
-    "learning": "Autor si mohl osvojit návrh distribuovaného systému a synchronizaci dat mezi nízkoúrovňovým mikrokontrolérem (Arduino) a vysokoúrovňovým počítačem (Raspberry Pi) pomocí sériové komunikace.",
+    "learning": "Autor si mohl osvojit návrh distribuovaného systému rozdělením logiky mezi nízkoúrovňový mikrokontrolér (Arduino pro řízení motorů a PWM) a výkonnější minipočítač (Raspberry Pi pro zpracování dat a mapování) komunikující přes UART.",
     "link": "https://github.com/martiinek/ArduPi-Car"
   }
 ]
